@@ -1,5 +1,6 @@
 # 📊 CryptoPulse - Live Crypto Tracker Dashboard
 
+## 🔗 Live Demo: [(https://coin-tracker-eta-blue.vercel.app/)]
 CryptoPulse is a professional, high-performance web application built with **React.js** that tracks real-time cryptocurrency data. It fetches live market prices, market caps, ranks, and 24-hour price changes using the CoinGecko API. 
 
 The project is optimized for speed, utilizes advanced React hooks for state management, and offers a premium user experience with real-time updates and personalization.
